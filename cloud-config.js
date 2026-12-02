@@ -1,0 +1,3 @@
+// Datos PÚBLICOS de tu proyecto de Firebase (Configuración del proyecto → General → Tus apps → Web).
+// La apiKey de Firebase no es secreta: la seguridad la dan las reglas de Firestore (firestore.rules).
+window.FS_CLOUD = { firebase: { apiKey: "AIzaSyCCn7eNas9l57-TZ-QsDLcDw9v2ouuZS60", authDomain: "ferrospotter.firebaseapp.com", projectId: "ferrospotter", appId: "1:220968019092:web:f5d32e6c6cc6a26e628081" } };
